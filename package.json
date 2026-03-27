@@ -1,0 +1,13 @@
+{
+  "name": "webdulich.api",
+   "type": "module",
+  "version": "1.0.0",
+  "description": "devquan",
+  "main": "src/server.js",
+  "author": "devquan",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
